@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joke Generator Layout</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fascinate+Inline&family=Gabriela&display=swap" rel="stylesheet">
+</head>
+<body class="background-class">
+
+
+ <div class="main-container">
+        <section class="left-panel">
+        <header class="brand-container">
+            <img src="images/images.png" alt="Logo" class="brand-logo">
+            <h1 class="brand">404: Joke Found</h1>
+            </header>
+            <div class="display-box" id="joke-display">
+                <% if (locals.setup && locals.punch) { %>
+                <p class="display-text"><%= setup %> <%= punch %></p>
+                <% } else { %>
+                <p class="display-text">Click the button to reveal a joke!</p>
+                <% } %>
+            </div>
+            <form action="/submit" method="GET">
+                 <button class="joke-btn" >GET A JOKE</button>
+            </form>
+        </section>
+
+        <section class="right-panel">
+            <h3>Why you'll love it</h3>
+            <div class="features-list">
+                <div class="feature-card">
+                    <img src="/images/happy-beaming.svg" alt="Icon 1" class="feature-icon">
+                    <p><span>Instant laughs </span><br>One click → one joke → instant serotonin.</p> 
+                </div>
+                <div class="feature-card">
+                <img src="/images/code.svg" alt="Icon 2" class="feature-icon">    
+                <p> <span>Relatable humor </span><br> Made for developers who live inside code.</p></div>
+                <div class="feature-card">
+                <img src="/images/dice-roll.svg" alt="Icon 3" class="feature-icon">
+                <p><span>API-powered randomness </span><br> Fresh jokes every time - no repeats, no caching sadness.</p></div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

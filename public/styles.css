@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    background-color: #B3BFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+.background-class{
+    background-image: url("data:image/svg+xml,<svg id='patternId' width='100%' height='100%' xmlns='http://www.w3.org/2000/svg'><defs><pattern id='a' patternUnits='userSpaceOnUse' width='32' height='32' patternTransform='scale(2) rotate(0)'><rect x='0' y='0' width='100%' height='100%' fill='%23424874ff'/><path d='M40 16h-6m-4 0h-6m8 8v-6m0-4V8M8 16H2m-4 0h-6m8 8v-6m0-4V8'  stroke-linecap='square' stroke-width='1' stroke='%2348b3afff' fill='none'/><path d='M16-8v6m0 4v6m8-8h-6m-4 0H8m8 24v6m0 4v6m8-8h-6m-4 0H8'  stroke-linecap='square' stroke-width='1' stroke='%23a7e399ff' fill='none'/></pattern></defs><rect width='800%' height='800%' transform='translate(-52,-20)' fill='url(%23a)'/></svg>")
+}
+
+.brand-container {
+    display: flex;
+    align-items: center; /* Vertical centering */
+    gap: 20px;          /* Space between image and text */
+    margin-bottom: 20px;
+}
+
+.brand-logo {
+    width: 40px;       
+    height: 40px;
+    object-fit: contain;
+    border-radius: 4px;  
+}
+p{
+    color:#666;
+    
+}
+span{
+    color:#476EAE;
+}
+.main-container {
+    display: flex;
+    width: 100%;
+    max-width: 1000px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden; /* Keeps corners rounded */
+}
+
+/* Left Panel */
+.right-panel {
+    flex: 1;
+    padding: 40px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.brand {
+    font-size: 1.5rem;
+    font-weight: 800;
+    font-family: "Fascinate Inline", system-ui;
+    color: #333;
+    
+}
+h3{
+    color:#666;
+    text-align: center;
+}
+.features-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.feature-card {
+    display: flex;
+    align-items: center; /* Vertical alignment */
+    gap: 15px;           /* Space between SVG and text */
+    padding: 15px 20px;
+    background: #f8f9fa;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    color: #444;
+    font-weight: 500;
+    transition: transform 0.2s ease;
+}
+.feature-card:hover {
+    transform: translateX(5px);
+    border-color: #4f46e5;
+}
+
+.feature-icon {
+    width: 24px;
+    height: 24px;
+    color: #4f46e5; /* Primary accent color */
+    flex-shrink: 0;  /* Prevents the icon from squishing */
+}
+
+/* Logo specific SVG styling */
+.brand-logo {
+    width: 32px;
+    height: 32px;
+    color: #333;
+}
+
+/* Right Panel */
+.left-panel {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #fafafa;
+    gap: 20px;
+}
+
+.display-box {
+    width: 100%;
+    min-height: 300px;
+    background-image: url("/images/joke-display.png");
+    background-size: cover;  
+    background-repeat: no-repeat;
+    background-position: center ;
+    border: 2px dashed #476EAE;
+    font-family: "Gabriela", serif;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+.display-text{
+    width:200px;
+}
+
+.joke-btn {
+    padding: 12px 30px;
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.joke-btn:hover {
+    background-color: #4338ca;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+    }
+    .left-panel {
+        border-right: none;
+        border-bottom: 1px solid #eee;
+    }
+}
